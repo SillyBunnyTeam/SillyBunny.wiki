@@ -1,3 +1,3 @@
-Welcome to the SillyBunny wiki!
+Note: if you are looking for documentation, please refer to our built in Help handbook in SillyBunny's home page, under the hamburger menu and "Help". This guide has information on SillyBunny's exclusive features. Please also refer to our README.md for links to other pertinent documentation.
 
-Note: this will be filled out in the future with detailed documentation on SillyBunny's exclusive features.
+We plan on introducing a more extensive documentation page based on SillyTavern's own in the near future.
